@@ -96,7 +96,6 @@ ro.hardware.gatekeeper=mitee
 ro.vendor.gps.chrdev=gps_drv_stp
 
 # Graphics
-ro.vendor.mtk_aal_support=1
 ro.vendor.display.type=lcd
 ro.vendor.colorpick_adjust=true
 ro.vendor.mtk_ovl_bringup=0
@@ -170,10 +169,10 @@ ro.vendor.mtk_nn.option=A,B,C,D,E,F,G,Z
 
 # Picture Quality
 persist.vendor.sys.pq.mtk_disp_clarity_support=0
-ro.vendor.mtk_aal_support=1
+ro.vendor.mtk_aal_support=0
 ro.vendor.mtk_pq_color_mode=1
 ro.vendor.mtk_pq_support=2
-ro.vendor.pq.mtk_aal_support=1
+ro.vendor.pq.mtk_aal_support=0
 ro.vendor.pq.mtk_ai_hdr_model_dq=0
 ro.vendor.pq.mtk_ai_scence_pq_support=0
 ro.vendor.pq.mtk_ai_sdr_to_hdr_support=0
@@ -198,7 +197,7 @@ ro.vendor.pq.mtk_mdp_lite_pq_support=0
 ro.vendor.pq.mtk_pq_interface_support=0
 ro.vendor.pq.mtk_pq_video_whitelist_support=0
 ro.vendor.pq.mtk_scltm_support=0
-ro.vendor.pq.mtk_ultra_dimming_support=1
+ro.vendor.pq.mtk_ultra_dimming_support=0
 ro.vendor.pq.mtk_ultra_resolution_support=0
 ro.vendor.pq.mtk_video_transition=0
 
