@@ -41,3 +41,12 @@ TARGET_USES_PICO_GAPPS := true
 TARGET_ENABLE_BLUR := true
 MISTOS_MAINTAINER := Y4shXD
 MIST_BUILD_TYPE := OFFICIAL
+
+# Ensure Data Restore Tool is installed as a privileged app on PICO GApps builds
+# so it receives WRITE_SECURE_SETTINGS from privapp-permissions-google-p.xml
+ifeq ($(WITH_GMS),true)
+ifeq ($(TARGET_USES_PICO_GAPPS),true)
+PRODUCT_PACKAGES += \
+    $(notdir $(wildcard vendor/gms/product/packages/privileged_apps/GoogleRestorePrebuilt*))
+endif
+endif
