@@ -27,4 +27,7 @@
      screen directly in front of the sensor. -->
     <dimen name="physical_fingerprint_sensor_center_screen_location_x">681px</dimen>
     <dimen name="physical_fingerprint_sensor_center_screen_location_y">749px</dimen>
+
+    <!-- Limit internal screen recorder framerate to stay within hardware VENC capabilities -->
+    <integer name="config_screenRecorderMaxFramerate">60</integer>
 </resources>
